@@ -12,7 +12,7 @@ let classifier;
 // A variable to hold the video we want to classify
 let video;
 
-// Variable for displaying the results on the canvas
+// Variable for displaying the results on the canvas!
 let label = "Model loading...";
 
 let imageModelURL = "https://teachablemachine.withgoogle.com/models/qEUfF-sq7/";
